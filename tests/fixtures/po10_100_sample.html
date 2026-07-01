@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head><title>Power of 10 - Ranking List - 100 - 2025</title></head>
+<body>
+<!-- a nav/layout table that must NOT be picked as the rankings table -->
+<table id="nav">
+  <tr><td>Home</td><td>Rankings</td><td>Results</td></tr>
+  <tr><td>News</td><td>Search</td><td>Login</td></tr>
+</table>
+
+<!-- the rankings table -->
+<table id="cphBody_lblCachedRankingList" class="alternate">
+  <tr>
+    <th>Rank</th><th>Perf</th><th>Wind</th><th>Name</th><th>AG</th>
+    <th>Coach</th><th>Club</th><th>Venue</th><th>Date</th>
+  </tr>
+  <tr>
+    <td>1</td><td>10.42</td><td>1.5</td>
+    <td><a href="/athletes/profile.aspx?athleteid=100001">Tommy Fielder</a></td>
+    <td>U20</td><td>J Smith</td><td>Blackheath &amp; Bromley</td><td>Birmingham</td><td>5 Jul 25</td>
+  </tr>
+  <tr>
+    <td>2</td><td>10.51</td><td>0.8</td>
+    <td><a href="/athletes/profile.aspx?athleteid=100002">Ade Okafor</a></td>
+    <td>U20</td><td>R Jones</td><td>Birchfield Harriers</td><td>Manchester</td><td>28 Jun 25</td>
+  </tr>
+  <tr>
+    <td>3</td><td>10.55</td><td>-0.2</td>
+    <td><a href="/athletes/profile.aspx?athleteid=100003">Marcus O'Neill</a></td>
+    <td>U20</td><td></td><td>Cardiff AAC</td><td>Cardiff</td><td>14 Jun 25</td>
+  </tr>
+  <!-- same athlete, a slower second performance later in the list: should dedupe -->
+  <tr>
+    <td>18</td><td>10.71</td><td>0.3</td>
+    <td><a href="/athletes/profile.aspx?athleteid=100001">Tommy Fielder</a></td>
+    <td>U20</td><td>J Smith</td><td>Blackheath &amp; Bromley</td><td>Bedford</td><td>3 May 25</td>
+  </tr>
+</table>
+</body>
+</html>
